@@ -1,4 +1,4 @@
-# GeoFS Wind, Terrain & Thermals Add-on
+# GeoFS Wind, Terrain & Thermals Add-on (v3.9)
 
 A real-time visualization of how wind interacts with terrain in **GeoFS**.
 
@@ -47,3 +47,6 @@ The add-on builds on these systems to provide a more detailed and interactive wa
 The thermal visualization is especially useful for **gliding**. The thermal volume mode makes areas of rising air easier to identify, allowing you to find thermals and use them to gain altitude without an engine.
 
 Have fun soaring! 🛩️
+
+> [!NOTE] 
+> ### This only works on *Geofs v3.9* for now.
