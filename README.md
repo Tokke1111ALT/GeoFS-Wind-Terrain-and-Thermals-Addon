@@ -42,6 +42,10 @@ This add-on uses GeoFS's existing atmospheric and thermal systems, including:
 
 The add-on builds on these systems to provide a more detailed and interactive way to visualize wind, terrain, and thermals.
 
+## Future plans
+- On/Off button (its an easy fix but im to tired now lol u can contribute it)
+- Overall improvements
+
 ## Great for Gliding
 
 The thermal visualization is especially useful for **gliding**. The thermal volume mode makes areas of rising air easier to identify, allowing you to find thermals and use them to gain altitude without an engine.
